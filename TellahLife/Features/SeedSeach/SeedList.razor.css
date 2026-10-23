@@ -1,3 +1,31 @@
 .test {
     margin-right: 20px;
 }
+
+.seed-grid {
+    display: grid;
+    border: ridge white 3px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin: 15px 5px;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: #000063;
+    color: white;
+
+    row-gap: 1rem;
+    grid-template-areas:
+        "flags  flags   flags   flags"
+        "link   seed    version verification";
+}
+
+.flags {
+    grid-area: flags;
+    font-size: 1.05rem;
+    text-wrap: wrap;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+a {
+    color: aliceblue
+}
