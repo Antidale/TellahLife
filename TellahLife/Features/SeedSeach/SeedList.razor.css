@@ -4,13 +4,13 @@
 
 .seed-grid {
     display: grid;
-    border: ridge white 3px;
+    border: ridge var(--text-color) 3px;
     border-radius: 5px;
     padding: 5px 10px;
     margin: 15px 5px;
     grid-template-columns: repeat(4, 1fr);
-    background-color: #000063;
-    color: white;
+    background-color: var(--ff-blue);
+    color: var(--text-color);
 
     row-gap: 1rem;
     grid-template-areas:
