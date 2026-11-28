@@ -1,0 +1,53 @@
+.nav-grid {
+    display: grid;
+    container-type: inline-size;
+
+    button {
+        margin-top: 5px;
+        margin-bottom: 5px;
+        margin-right: 5px;
+        padding: .5rem;
+        justify-self: end;
+        background-color: #000063;
+        border: 2px ridge oldlace;
+        border-radius: 8px;
+        font-size: 1.5rem;
+    }
+}
+
+nav {
+    background-color: #000063;
+    color: oldlace;
+    border-radius: 8px;
+    border: 2px ridge oldlace;
+
+    @container (min-width: 641px) {
+        width: fit-content;
+        margin: 5px auto;
+        padding: 0 8px;
+    }
+
+    >ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex
+    }
+}
+
+@container (max-width: 640px) {
+    nav>ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@container (min-width: 641px) {
+    .navbar-toggler {
+        display: none;
+    }
+
+    .collapse {
+        display: block;
+    }
+}
