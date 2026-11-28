@@ -1,0 +1,31 @@
+﻿<div class="nav-grid">
+    <button title="Navigation menu" class="navbar-toggler nf nf-cod-menu" @onclick="ToggleNavMenu">
+    </button>
+
+    <div class="@NavMenuCssClass" @onclick="ToggleNavMenu">
+        <nav>
+            <ul>
+                <NavItem IconName="nf-md-car_convertible" LinkName="EEGP" LinkRef="eegp" />
+                <NavItem IconName="nf-fae-poison nf-cod-beaker" LinkName="Poison" LinkRef="poison" />
+                <NavItem IconName="nf-md-tournament" LinkName="Side Tournies" LinkRef="tournaments" />
+                <NavItem IconName="nf-seti-code_search" LinkName="Seeds" LinkRef="seeds" />
+                <NavItem IconName="nf-fa-flag_checkered" LinkName="Races" LinkRef="races" />
+                <NavItem IconName="nf-md-orbit" LinkName="SMZ3 Countdown" LinkRef="https://countdown.tellah.life" />
+            </ul>
+            
+        </nav>
+    </div>
+</div>
+
+
+
+@code {
+    private bool collapseNavMenu = true;
+
+    private string? NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+}
