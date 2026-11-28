@@ -1,16 +1,9 @@
 ﻿@if (AppState.Seeds.Any())
 {
-
     @foreach (var seed in AppState.Seeds)
     {
         <div class="seed-grid">
-            @* single line *@
             <p class="flags">@seed.Flagset</p>
-            @* 
-                at a decent width these should be all in one line 
-                but maybe go to a 2 wide, then just stacked
-            *@
-            
             <a class="link" href="/seeds/@seed.SeedId">Permalink</a>
             <p class="seed">@seed.Seed</p>
             <p class="version">@seed.Version</p>
@@ -31,6 +24,4 @@
             await AppState.FetchSeeds();
         }
     }
-
-    //TODO: figure out how to display the list of returned seeds well, especially the flags
 }
