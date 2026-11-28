@@ -1,11 +1,12 @@
 ﻿.oi {
     width: 2rem;
-    font-size: 1.1rem;
-    vertical-align: text-top;
-    top: -2px;
+    font-size: 1rem;
 }
 
-.nav-item {
-    font-size: 0.9rem;
-    padding: 1rem;
+a {
+    display: block;
+    font-size: 1rem;
+    padding: 10px;
+    color: var(--text-color);
+    text-decoration: none;
 }
