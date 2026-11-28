@@ -21,13 +21,6 @@ nav {
     border-radius: 8px;
     border: 2px ridge var(--text-color);
 
-    anchor-name: --highlight;
-
-    li:hover,
-    :active:focus {
-        anchor-name: --highlight;
-    }
-
     >ul {
         list-style: none;
         padding: 0;
