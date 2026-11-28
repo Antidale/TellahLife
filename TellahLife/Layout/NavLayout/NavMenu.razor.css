@@ -35,6 +35,13 @@ nav {
     }
 }
 
+/* 
+    TODO: decide how I want to organize the css here
+    It feels not good to have the same @container rule (min-width: 641px) repeated in this file.
+
+    Once I go in and add the mouse-following stuff, I'll have a better sense of how gnarly the nav section looks above and make a final decision then
+
+*/
 @container (max-width: 640px) {
     nav>ul {
         display: grid;
