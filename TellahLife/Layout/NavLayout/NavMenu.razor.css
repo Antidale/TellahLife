@@ -8,23 +8,24 @@
         margin-right: 5px;
         padding: .5rem;
         justify-self: end;
-        background-color: #000063;
-        border: 2px ridge oldlace;
+        background-color: var(--ff-blue);
+        border: 2px ridge var(--text-color);
         border-radius: 8px;
         font-size: 1.5rem;
     }
 }
 
 nav {
-    background-color: #000063;
+    background-color: var(--ff-blue);
     color: oldlace;
     border-radius: 8px;
-    border: 2px ridge oldlace;
+    border: 2px ridge var(--text-color);
 
-    @container (min-width: 641px) {
-        width: fit-content;
-        margin: 5px auto;
-        padding: 0 8px;
+    anchor-name: --highlight;
+
+    li:hover,
+    :active:focus {
+        anchor-name: --highlight;
     }
 
     >ul {
@@ -35,13 +36,6 @@ nav {
     }
 }
 
-/* 
-    TODO: decide how I want to organize the css here
-    It feels not good to have the same @container rule (min-width: 641px) repeated in this file.
-
-    Once I go in and add the mouse-following stuff, I'll have a better sense of how gnarly the nav section looks above and make a final decision then
-
-*/
 @container (max-width: 640px) {
     nav>ul {
         display: grid;
@@ -50,6 +44,12 @@ nav {
 }
 
 @container (min-width: 641px) {
+    nav {
+        width: fit-content;
+        margin: 5px auto;
+        padding: 10px;
+    }
+
     .navbar-toggler {
         display: none;
     }
